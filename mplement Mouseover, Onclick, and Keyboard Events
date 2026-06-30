@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Events Example</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #box {
+            width: 250px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid blue;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>JavaScript Events Demonstration</h1>
+
+    <!-- Mouseover Event -->
+    <div id="box" onmouseover="mouseOverEvent()">
+        Move mouse over this box
+    </div>
+
+    <br>
+
+    <!-- Onclick Event -->
+    <button onclick="clickEvent()">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <!-- Keyboard Event -->
+    <input type="text" 
+           placeholder="Press any key"
+           onkeydown="keyboardEvent(event)">
+
+    <p id="message"></p>
+
+
+    <script>
+
+        // Mouseover Event
+        function mouseOverEvent() {
+            document.getElementById("box").style.backgroundColor = "orange";
+            document.getElementById("message").innerHTML =
+            "Mouse is over the box";
+        }
+
+
+        // Onclick Event
+        function clickEvent() {
+            document.getElementById("message").innerHTML =
+            "Button was clicked!";
+        }
+
+
+        // Keyboard Event
+        function keyboardEvent(event) {
+            document.getElementById("message").innerHTML =
+            "You pressed: " + event.key;
+        }
+
+    </script>
+
+</body>
+</html>
